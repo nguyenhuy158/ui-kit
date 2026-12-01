@@ -648,3 +648,7 @@ Muốn chặn nháy trắng lúc tải trang, thêm script này vào `<head>` c�
 ### Custom select, date range và textarea tự giãn
 
 Xem [hướng dẫn form controls](docs/form-controls.md) cho `Listbox`, `DateRangePicker` và `<Textarea autoSize>`. Demo chạy tại `/picker-demo.html`.
+
+## CLI device sign-in
+
+Use the [device sign-in pattern](docs/device-sign-in.md) for the browser approval screen.
