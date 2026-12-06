@@ -70,7 +70,9 @@ See the [huyab.cfd ecosystem map](https://github.com/nguyenhuy158/kit/blob/main/
 - Kit packages: `@huyab/config` (Biome + tsconfig base), `@huyab/e2e`
   (`startServer`, `run`, `findChromium` in `e2e/`), reusable CI
   `nguyenhuy158/kit/.github/workflows/check.yml@v0.1.0`.
-- Talks to: no repo at runtime. `src/styles/tokens.css` and components are
+- Talks to: `ph.huyab.cfd` only (PostHog through `a.js` in `index.html`, CSP in
+  `public/_headers`). Components never call analytics; apps wire it up as kit
+  `docs/ECOSYSTEM.md` section 4.6 says. `src/styles/tokens.css` and components are
   copied into ai-english, chia-keo, notes, monitor, share, cardstat and huyabhome.
 - Layout: apps with a frontend and a Worker backend use `frontend/src/` and
   `backend/src/` (kit `docs/AGENTS-SKELETON.md`, "Layout rule"), so copy
