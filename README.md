@@ -117,3 +117,5 @@ Static JavaScript apps: [DOM buttons, loading, toast and action gate](docs/dom-f
 [Custom select, date range và textarea tự giãn](docs/form-controls.md) · demo `/picker-demo.html`.
 
 [Dùng token không cần copy hay build (trang tĩnh)](docs/hosted.md).
+
+Script/CLI trong repo này in output cho agent đọc theo [AXI](https://axi.md/); checklist đầy đủ ở `kit` `docs/CLI-CHECKLIST.md`.
